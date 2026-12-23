@@ -1,6 +1,6 @@
 # Decision tree against neural network
 
-Two ways of doing AI on the same problem: recognising the species of an iris flower from four measurements. I wrote both algorithms from scratch in Python with NumPy, without a ready-made library such as scikit-learn, to understand how they work. University project, second year.
+Two ways of doing AI on the same problem: recognising the species of an iris flower from four measurements. I wrote both algorithms from scratch in Python with NumPy, without a ready-made library such as scikit-learn, to understand how they work.
 
 ## Results
 
